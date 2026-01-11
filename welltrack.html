@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>WellTrack</title>
+</head>
+
+<body>
+<h2>WellTrack</h2>
+
+Mood:
+<select id="m">
+  <option>Happy</option>
+  <option>Okay</option>
+  <option>Sad</option>
+</select><br><br>
+
+Water (glasses):
+<input id="w" type="number"><br><br>
+
+Exercise (mins):
+<input id="e" type="number"><br><br>
+
+<button onclick="save()">Save</button>
+
+<p id="out"></p>
+
+<script>
+function save(){
+  let d={
+    mood:m.v

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Recycle Radar</title>
+</head>
+
+<body>
+<h2>Recycle Radar</h2>
+
+Select waste type:
+<select id="waste">
+  <option>Plastic</option>
+  <option>Paper</option>
+  <option>Glass</option>
+  <option>E-waste</option>
+</select><br><br>
+
+<button onclick="find()">Find Recycling Info</button>
+
+<p id="out"></p>
+
+<script>
+function find(){
+  let w = waste.value;
+  let msg = "";
+
+  if(w=="Plastic") msg="Use plastic recycling bin 🧴";
+  if(w=="Paper") msg="Use paper recycling bin 📄";
+  if(w=="Glass") msg="Use glass recycling bin 🍾";
+  if(w=="E-waste") msg="Take to e-waste center 💻";
+
+  out.innerHTML = msg;
+}
+</script>
+
+</body>
+</html>
